@@ -4,5 +4,11 @@ In de source code you will find messages with the change call:<br>
 'qsizetype QByteArray::count()' const is deprecated: Use size() or length() instead.<br>
 To change we have to study the main routine function near this message. <p>
 
-The file appglobal.cpp = you find the 'version'  number - in cleaning face placed on 10.0.00
+The file appglobal.cpp = you find the 'version'  number - in cleaning face placed on 10.0.00<p>
+
+Change in the file qttsv.pro the line:<br>
+QT += core gui  to:<br>
+QT += core sql gui<p>
+
+If done .. all the errors with Qstring etc. will be gone !
 
