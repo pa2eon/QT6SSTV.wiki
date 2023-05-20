@@ -11,5 +11,9 @@ QT += core gui <br>
 to .. <br>
 QT += core sql gui<p>
 
-If done .. all the errors with Qstring etc. will be gone !
+If done .. all the errors with Qstring etc. will be gone !<p>
+
+In the file 'appglobal.cpp'  you will find the basic setup parms for the program.<br>
+The line ' Organisation' is the hidden folder where the config file is placed.<br>
+If you have changed this to your own radio-call .. the new settings will be saved their. 
 
