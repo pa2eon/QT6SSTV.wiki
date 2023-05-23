@@ -41,6 +41,14 @@ Files who will need **extra attention** about the lines/routine 'count()' who wi
 > appglobal.cpp<br>
 > MOTSlideShow.cpp
 
+To create the software without QT-creator use the extra installs as written before and then the next lines:
+* git clone https://github.com/pa2eon/QT6SSTV
+* mkdir src/build
+* cd src/build
+* qmake ..
+* make -j2            ==> j2 or j4 this depends your computer.
+* sudo make install
+
 **For QT version 6.5 creator users (not supported in this code):**
 
 In de source code you will find messages with the change call:<br>
