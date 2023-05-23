@@ -46,7 +46,7 @@ To create the software without QT-creator use the extra installs as written befo
 Go inside the QT6SSTV folder<br>
 * mkdir src/build
 * cd src/build
-* qmake ..
+* ../qmake
 * make -j2            ==> j2 or j4 this depends your computer.
 * sudo make install
 
