@@ -43,6 +43,7 @@ Files who will need **extra attention** about the lines/routine 'count()' who wi
 
 To create the software without QT-creator use the extra installs as written before and then the next lines:
 * git clone https://github.com/pa2eon/QT6SSTV
+Go inside the QT6SSTV folder<br>
 * mkdir src/build
 * cd src/build
 * qmake ..
