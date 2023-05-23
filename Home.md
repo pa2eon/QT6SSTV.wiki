@@ -33,7 +33,7 @@ _QT += core sql gui_<p>
 
 If done .. all the errors with Qstring etc. will be gone !<p>
 Files who will need **extra attention** about the lines/routine 'count()' who will be 'size()'  or 'length()'<P>
-> ourcedecoder.cpp <br>
+> sourcedecoder.cpp <br>
 > drmtransmitter.cpp<br>
 > reedsolomoncoder.cpp<br>
 > jp2io.cpp<br>
