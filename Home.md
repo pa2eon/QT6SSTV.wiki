@@ -32,8 +32,14 @@ to .. <br>
 _QT += core sql gui_<p>
 
 If done .. all the errors with Qstring etc. will be gone !<p>
-
-
+Files who will need **extra attention** about the lines/routine 'count()' who will be 'size()'  or 'length()'<P>
+> ourcedecoder.cpp <br>
+> drmtransmitter.cpp<br>
+> reedsolomoncoder.cpp<br>
+> jp2io.cpp<br>
+> rigcontrol.cpp<br>
+> appglobal.cpp<br>
+> MOTSlideShow.cpp
 
 **For QT version 6.5 creator users (not supported in this code):**
 
