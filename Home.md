@@ -51,7 +51,7 @@ Go inside the QT6SSTV folder<br>
 * make -j2            ==> j2 or j4 this depends your computer.
 * sudo make install
 
-**For QT version 6.5 creator users (not supported in this code):**
+### For QT version 6.5 creator users (not supported in this code): ###
 
 In de source code you will find messages with the change call:<br>
 'qsizetype QByteArray::count()' const is deprecated: Use size() or length() instead.<br>
