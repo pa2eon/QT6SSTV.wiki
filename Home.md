@@ -6,7 +6,8 @@ The Qsstv software will use the hamlib software.<br>
 You can find the correct installation in the next link: https://www.linuxwolfpack.com/linuxmint_17_build_hamlib_fldigi_from_source.php <p>
 After this install you have to update/install a few packages:<p>
 * sudo apt-get install libhamlib-dev or libhamlib++-dev
-* sudo apt-get install qt6-base-dev qt6-base-dev-tools qt6-gtk-platformtheme qt6-qpa-plugins<p>
+* sudo apt-get install qt6-base-dev
+(qt6-base-dev-tools qt6-gtk-platformtheme qt6-qpa-plugins install automatically with qt6-base-dev)<p>
 
 When installed the QT-creator you have to give the next commands:<br>
 * export export PATH=/opt/Qt/6.2.4/gcc_64/bin/:$PATH 
