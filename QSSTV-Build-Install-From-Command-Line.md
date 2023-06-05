@@ -1,6 +1,7 @@
 Download the QSSTV software (clone it from Git, download a copy etc)
 
-### To build the QSSTV code, execute the following commands
+### Building the QSSTV code
+To build the qsstv code execute the following commands
 * cd {parent folder of qsstv software}
 * mkdir src/build
 * cd src/build
@@ -10,6 +11,7 @@ Download the QSSTV software (clone it from Git, download a copy etc)
 If the code compiles correctly, you should now have the qsstv executable in the build directory which can be run using
 * ./qsstv
 
-### To Install the QSSTV code on your machine
+### Installing the QSSTV
+To install the qsstv code on your machine
 
 * sudo make install
