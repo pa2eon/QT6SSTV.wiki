@@ -3,7 +3,8 @@ This page tells you how to setup a linux computer and prepare it to be able to b
 ## Linux Mint
 Install LM21.1 plus all updates
 
-## Install Non Qt Related Libraries ie
+## Install Non Qt Related Libraries
+Execute the following commands
 * sudo apt-get install g++
 * sudo apt-get install libfftw3-dev
 * sudo apt-get install libhamlib-dev
